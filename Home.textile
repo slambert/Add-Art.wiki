@@ -1,3 +1,5 @@
 Welcome to the Add-Art wiki!
 
-For now, everything is on the original wiki: http://dev.eyebeam.org/projects/add-art/wiki/Add-Art
+For now, everything is on the "original wiki":http://dev.eyebeam.org/projects/add-art/wiki/Add-Art
+
+Our ticket system is "still over there too":http://dev.eyebeam.org/projects/add-art/tickets
