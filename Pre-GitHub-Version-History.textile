@@ -1,0 +1,50 @@
+==0.8.51==
+* new version of AdBlock Plus, plus improvements to the spacing (based on the recommendations of AMO editors) and a new default show using Chat Roulette as a source.
+
+==0.8.3 & 0.8.4==
+* adding latest version of ABP
+
+==0.8.2==
+* Newer, better tooltip text
+* Default art is not black spaces, less confusing for users.
+* moved all updates to addons.mozilla.org
+
+==0.8.1==
+* works with all 3.0.* versions of Firefox
+* includes a preference in about:config so you can turn off "new art alerts"
+
+==0.8.0==
+* works with Firefox 3
+
+==0.7.0==
+* *New Show: Charles Broskoski*
+* Automatic downloads of new art.  Add-Art no longer requires users to update the plugin to get new art.  Thanks "Ethan Ham":http://www.ethanham.com/!
+
+==0.5.4==
+* *New Show: Monica Studer and Christoph van den Berg: Vue des Alpes.  Sarah Cook, Curator.*
+
+==0.5.3==
+* *New Show: Bennett Williamson: Screenshots from The Computer Chronicles (resized and cropped)*
+
+==0.5.2==
+* *New Show: Hirsoshige: 100 Views of Edo*
+* first public release
+
+==0.5.1==
+* *New Show: Favorite Works of the Mechanical Turks*.  Images found by people on "Amazon.com's Mechanical Turk":http://en.wikipedia.org/wiki/Amazon_Mechanical_Turk The HIT was "Find an artwork in the public domain that you love." They were then instructed to crop the image in the various ways necessary for an Add-Art show.
+
+==0.5.0==
+* *New Show: Classics*.  Images of Yves Klein, Gordon Matta-Clark, Chris Ware, Pablo Picasso, Cindy Sherman, Ed Ruscha, Marcel Duchamp, and Andy Warhol.
+* Bundles in the AdBlockPlus plugin as well (updated to latest version)
+
+
+==0.4.6c==
+* uses McCoy signature system
+* works in FF3 - but it's a fluke.  Allows us to work on implementing in FF3.
+
+==0.4.6b==
+* *New Show: Color Fields*.  8 different colors.  It's not exciting, but it's not supposed to be - it's digital minimalism.  Also helps us test.
+
+==0.4.5==
+* Added auto updating
+* *New Show: Americana*.  Images of Abraham Lincoln, Eagles and American Flags, Hamburgers, Evel Knievel, Golf, and other surprises.
