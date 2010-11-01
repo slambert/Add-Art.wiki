@@ -2,7 +2,8 @@
 
 If you are an artist, curator, or user of Add-Art, our public site http://add-art.org might make more sense.
 
-##What is Add-Art?## Add-Art is a Firefox plugin that replaces ads on websites with art images!
+##What is Add-Art?## 
+Add-Art is a Firefox plugin that replaces ads on websites with art images!
 
 ##The Purpose of Add-Art##
 * Provide millions of web users with an option to view to art instead of advertising during everday web browsing.
