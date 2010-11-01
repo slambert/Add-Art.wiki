@@ -1,8 +1,8 @@
 *Please note:* Things are in the process of being migrated from our [old wiki](http://dev.eyebeam.org/projects/add-art/wiki/Add-Art)
 
-If you are an artist, curator, or user of Add-Art, our public site http://add-art.org might make more sense.
+If you are an artist, curator, or user of Add-Art, our public site [add-art.org](http://add-art.org) might make more sense.
 
-##What is Add-Art?## 
+##What is Add-Art? 
 Add-Art is a Firefox plugin that replaces ads on websites with art images!
 
 ##The Purpose of Add-Art##
