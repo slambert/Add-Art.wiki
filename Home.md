@@ -23,3 +23,5 @@ Add-Art will be an alternative venue for living artists to display their work. T
 * add-art will never be a product. It will always be free and open source.
 * Add-Art does not need to go on forever. Add-art’s survival is not more important than it’s goals. (If Add-Art can't meet it's goals, it can die and that’s ok)
 * To display decorative art works, or to try to please everyone.
+
+If you're interested in making something that uses this code, but is different than these goals, feel free. Just name it something else.
