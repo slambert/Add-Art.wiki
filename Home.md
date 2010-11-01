@@ -25,3 +25,6 @@ Add-Art will be an alternative venue for living artists to display their work. T
 * To display decorative art works, or to try to please everyone.
 
 If you're interested in making something that uses this code, but is different than these goals, feel free. Just name it something else.
+
+##Get started
+[[How to contribute]]
