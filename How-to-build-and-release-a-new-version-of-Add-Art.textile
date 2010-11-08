@@ -1,0 +1,14 @@
+This is simulating an exciting 0.4.4 release
+
+# make sure the version of AdBlock Plus is the most current available and update if necessary - check here: http://adblockplus.org/en/installation
+# edit @addart/install.rdf@ and update the version number (em:version)
+# run compile.sh (in the Add-Art/ directory) using @machine$ sh compile.sh@ in the terminal to build a new XPI ~use build.bat for windows folks~
+# compile.sh will create 2 files addart-build.xpi, which is just Add-Art and addart.xpi, which is the plugin bundled with AdBlockPlus. Rename @addart.xpi@ to something sexy and self-descriptive, like @addart-0-4-4.xpi@
+# add, commit, and push your release in Git (see http://learn.github.com/ for more info)
+# tag your release in Git http://learn.github.com/p/tagging.html
+## while in Add-Art/ run @git tag -a v0.4.4 -m 'version 0.4.4'@
+## push your tag @git push --tags@
+# submit the update to addons.mozilla.org
+# update the [[version history]]
+# ???
+# PROFIT!
