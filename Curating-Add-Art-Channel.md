@@ -3,38 +3,9 @@ Curators can choose between 1 to 8 artists for a show.  Artists for solo shows m
 
 We have well over 25,000 users.  This is a broad swath of people.  People use this at work and on computers their kids use.  (Someday we'll have a NSFW version of Add-Art, but right now we don't.) People will read your artist/curators statement when they don't understand the work.  Avoid "art speak" in your statement and break it down into terms everyday people can understand.
 
-##Schedule
-Every two weeks, changing on a saturday.  
-
-2010 Schedule:
-
-* Jonathan Hall (1/16/09) 
-* Michelle Hyun (1/30/10)
-* Anuradha Vikram (2/13/10)
-* Lindsay Kelley (2/27/10)
-* Ted Mineo (3/13/10)
-* Sarah Garrett (3/27/10)
-* Tobey Albright (4/10/10)
-* Zev and Larken (4/24/10)
-* Jennifer Dudley (5/8/10)
-* Jordan Seiler (5/22/10)
-* Sharon Butler (6/5/10)
-* Petrushka Bazin (6/19/10)
-* Parker Ito (7/3/10)
-* David Morgan (7/17/10)
-* Carolina Miranda (7/31/10) 
-* Joanna Montoya (8/14/10)
-* dacops (8/28/10)
-* Chris Fallon (9/11/10)
-* Hrag Vartanian (9/25/10)
-* Phil Maisel and Jon Rafman (10/9/10)
-* Chuck Mobley (10/23/10)
-
-BACK UP: NATHALIE PERRIN
-
 ##How to Curate a Show
 
-1. Intro:<br/>
+####Intro:
 First, let's define our terms and how this works.  A *show* is made up of *bodies of work*. 
 
 A *body of work* is made up of 17 different sized individual images.  The 17 dimensions match the common sizes of advertising banners on the internet.  The image(s) you choose to make a *body of work* can be cropped from the same source image, or different images - it's up to you.
@@ -43,7 +14,12 @@ A *show* is made up of 8 *bodies of work*, a total of 136 individual images.  Th
 
 Add-Art replaces all the ads on a page with one *body of work*.  It chooses this at random.  Each page you navigate to, it decides which body of work to use.
 
-2. Cropping images:
+###Add-Art Cropping Tool
+
+While you *can* do all the steps below, we built a cropping tool to make it easier. Read through the directions below so you understand what and why you're doing, then check out the tool: http://add-art.org/crop/.
+
+####Cropping images:
+
 Crop the images to the following dimensions at 72dpi - Width X Height
 The images must be the exact size, otherwise the program will not load them. As a curator, please make sure that the work is coming in the correct size.
 
@@ -69,14 +45,13 @@ file formats for the images: .jpg so far.
 
 *If you're a curator, you probably don't want to do this all yourself because 1) it's tedious to do 8 times, and 2) the artist will probably want to make decisions on how the image is cropped.*
 
-Paige Saez offers this photoshop file http://visitsteve.com/foryou/addart/template.psd  that helped her crop the images.
+####Name the body of work including the dimensions at the end.  
+For example: 1name88x31.jpg, 1name120x240.jpg, 1name120x600.jpg, etc.  The second body of work would be 2name88x31.jpg, 2name120x240.jpg, 2name120x600.jpg, etc. 
 
-3. Name the body of work including the dimensions at the end.  For example:
-1name88x31.jpg, 1name120x240.jpg, 1name120x600.jpg, etc.  The second body of work would be 2name88x31.jpg, 2name120x240.jpg, 2name120x600.jpg, etc. 
+####Pack all the images up and send them to us with a curatorial statement for the show
 
-4. Pack all the images up and send them to us with a curatorial statement for the show
-
-5. PROMOTE your show! (The last, but very important step)
+####PROMOTE your show! 
+(The last, but very important step)
 - follow add-art on twitter
 - become a fan on facebook
 - send email to your friends and
@@ -84,6 +59,35 @@ Paige Saez offers this photoshop file http://visitsteve.com/foryou/addart/templa
 - post about the show on your:
 - website
 - social networks
+
+##Schedule
+Every two weeks, changing on a saturday.  
+
+###2010 Schedule:
+
+* Jonathan Hall (1/16/09) 
+* Michelle Hyun (1/30/10)
+* Anuradha Vikram (2/13/10)
+* Lindsay Kelley (2/27/10)
+* Ted Mineo (3/13/10)
+* Sarah Garrett (3/27/10)
+* Tobey Albright (4/10/10)
+* Zev and Larken (4/24/10)
+* Jennifer Dudley (5/8/10)
+* Jordan Seiler (5/22/10)
+* Sharon Butler (6/5/10)
+* Petrushka Bazin (6/19/10)
+* Parker Ito (7/3/10)
+* David Morgan (7/17/10)
+* Carolina Miranda (7/31/10) 
+* Joanna Montoya (8/14/10)
+* dacops (8/28/10)
+* Chris Fallon (9/11/10)
+* Hrag Vartanian (9/25/10)
+* Phil Maisel and Jon Rafman (10/9/10)
+* Chuck Mobley (10/23/10)
+
+BACK UP: NATHALIE PERRIN
 
 ###Interested curators without scheduled shows
 * Joanna Raczkiewicz
