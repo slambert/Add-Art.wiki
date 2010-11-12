@@ -1,5 +1,3 @@
-*Please note:* Things are in the process of being migrated from our [old wiki](http://dev.eyebeam.org/projects/add-art/wiki/Add-Art)
-
 If you are an artist, curator, or user of Add-Art, our public site [add-art.org](http://add-art.org) might make more sense.
 
 ##What is Add-Art? 
@@ -28,3 +26,4 @@ If you're interested in making something that uses this code, but is different t
 
 ##Get started
 [[How to contribute]]
+[https://github.com/slambert/Add-Art/wiki/_pages](index of wiki pages)
