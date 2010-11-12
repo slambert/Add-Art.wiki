@@ -102,7 +102,7 @@ BACK UP: NATHALIE PERRIN
 * [deletia] Co-editors Lynn Harris & Paul Stanley
 * Artistic Evolution, Inc
 
-===Interested artists (and their websites) without scheduled shows===
+###Interested artists (and their websites) without scheduled shows
 For curators who need an artist to fill out a show. Please feel free to contact these artists who have expressed interest in Add-Art.
 * Vahakn Matossian http://www.vahakn.co.uk/
 * wendy macnaughton http://wendymacnaughton.blogspot.com
