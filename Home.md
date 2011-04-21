@@ -1,5 +1,7 @@
 If you are an artist, curator, or user of Add-Art, our public site [add-art.org](http://add-art.org) might make more sense.
 
+We're looking for a new Lead Developer for Add-Art - know anyone? http://wp.me/pdMh3-F1
+
 ##What is Add-Art? 
 Add-Art is a Firefox plugin that replaces ads on websites with art images!
 
