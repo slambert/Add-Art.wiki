@@ -27,5 +27,5 @@ Add-Art will be an alternative venue for living artists to display their work. T
 If you're interested in making something that uses this code, but is different than these goals, feel free. Just name it something else.
 
 ##Get started
-[[How to contribute]]
-[https://github.com/slambert/Add-Art/wiki/_pages](index of wiki pages)
+ * [[How to contribute]]
+ * [index of all pages](https://github.com/slambert/Add-Art/wiki/_pages)
