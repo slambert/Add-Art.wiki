@@ -26,36 +26,36 @@ The images must be the exact size, otherwise the program will not load them. As 
 
 (taken from: [wikipedia/web_banner](https://en.wikipedia.org/wiki/Web_banner)
 
-* Rectangles
-        * 336 x 280 - Large Rectangle
-        * 300 x 250 - Medium Rectangle
-        * 180 x 150 - Rectangle
-        * 300 x 100 - 3:1 Rectangle
-        * 240 x 400 - Vertical Rectangle
+* **Rectangles**
+* 336 x 280 - Large Rectangle
+* 300 x 250 - Medium Rectangle
+* 180 x 150 - Rectangle
+* 300 x 100 - 3:1 Rectangle
+* 240 x 400 - Vertical Rectangle
 
-*  Squares
-        * 250 x 250 - Square Pop-up
+* **Squares**
+* 250 x 250 - Square Pop-up
 
-*  Banners
-    	* 720 x 300 - Pop-Under
-    	* 728 x 90 - Leaderboard
-        * 468 x 60 - Full Banner
-        * 234 x 60 - Half Banner
-        * 120 x 240 - Vertical Banner
+* **Banners**
+* 720 x 300 - Pop-Under
+* 728 x 90 - Leaderboard
+* 468 x 60 - Full Banner
+* 234 x 60 - Half Banner
+* 120 x 240 - Vertical Banner
 
-* Buttons
-        * 120 x 90 - Button 1
-        * 120 x 60 - Button 2
-        * 88 x 31 - Micro Bar
-        * 88 x 15 - Micro Button
-        * 125 x 125 - Square Button
+* **Buttons**
+* 120 x 90 - Button 1
+* 120 x 60 - Button 2
+* 88 x 31 - Micro Bar
+* 88 x 15 - Micro Button
+* 125 x 125 - Square Button
 
-* Skyscrapers
-        * 120 x 600 - Standard Skyscraper
-        * 160 x 600 - Wide Skyscraper
-        * 300 x 600 - Half-Page
+* **Skyscrapers**
+* 120 x 600 - Standard Skyscraper
+* 160 x 600 - Wide Skyscraper
+* 300 x 600 - Half-Page
 
-* If you're a curator, you probably don't want to do this all yourself because 1) it's tedious to do 8 times, and 2) the artist will probably want to make decisions on how the image is cropped.*
+If you're a curator, you probably don't want to do this all yourself because 1) it's tedious to do 8 times, and 2) the artist will probably want to make decisions on how the image is cropped.*
 
 ####Name the body of work including the dimensions at the end.  
 For example: 
