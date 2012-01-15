@@ -8,7 +8,7 @@ We have well over 25,000 users.  This is a broad swath of people.  People use th
 ####Intro:
 First, let's define our terms and how this works.  A *show* is made up of *bodies of work*. 
 
-A *body of work* is made up of 17 different sized individual images.  The 17 dimensions match the common sizes of advertising banners on the internet.  The image(s) you choose to make a *body of work* can be cropped from the same source image, or different images - it's up to you.
+A *body of work* is made up of 19 different sized individual images.  The 19 dimensions match the common sizes of advertising banners on the internet.  The image(s) you choose to make a *body of work* can be cropped from the same source image, or different images - it's up to you.
 
 A *show* is made up of 8 *bodies of work*, a total of 136 individual images.  The plugin requires 8 different bodies of work.  If you have fewer, you can duplicate some, and the duplicated ones will appear more frequently.
 
@@ -16,37 +16,62 @@ Add-Art replaces all the ads on a page with one *body of work*.  It chooses this
 
 ###Add-Art Cropping Tool
 
-While you *can* do all the steps below, we built a cropping tool to make it easier. Read through the directions below so you understand what and why you're doing, then check out the tool: http://add-art.org/crop/.
+While you *can* do all the steps below, we built a cropping tool to make it easier. Read through the directions below so you understand what and why you're doing, then [check out the tool](http://add-art.org/crop/)
 
 ####Cropping images:
 
 Crop the images to the following dimensions at 72dpi - Width X Height
 The images must be the exact size, otherwise the program will not load them. As a curator, please make sure that the work is coming in the correct size.
 
-* 88x31
-* 120x240
-* 120x600
-* 125x125
-* 150x60
-* 160x600
-* 180x150
-* 184x90
-* 234x60
-* 240x400
-* 250x250
-* 300x250
-* 300x600
-* 336x280
-* 392x72
-* 468x60
-* 728x90
 
-file formats for the images: .jpg so far.
+(taken from: [wikipedia/web_banner](https://en.wikipedia.org/wiki/Web_banner)
 
-*If you're a curator, you probably don't want to do this all yourself because 1) it's tedious to do 8 times, and 2) the artist will probably want to make decisions on how the image is cropped.*
+* Rectangles
+        * 336 x 280 - Large Rectangle
+        * 300 x 250 - Medium Rectangle
+        * 180 x 150 - Rectangle
+        * 300 x 100 - 3:1 Rectangle
+        * 240 x 400 - Vertical Rectangle
+
+*  Squares
+        * 250 x 250 - Square Pop-up
+
+*  Banners
+    	* 720 x 300 - Pop-Under
+    	* 728 x 90 - Leaderboard
+        * 468 x 60 - Full Banner
+        * 234 x 60 - Half Banner
+        * 120 x 240 - Vertical Banner
+
+* Buttons
+        * 120 x 90 - Button 1
+        * 120 x 60 - Button 2
+        * 88 x 31 - Micro Bar
+        * 88 x 15 - Micro Button
+        * 125 x 125 - Square Button
+
+* Skyscrapers
+        * 120 x 600 - Standard Skyscraper
+        * 160 x 600 - Wide Skyscraper
+        * 300 x 600 - Half-Page
+
+* If you're a curator, you probably don't want to do this all yourself because 1) it's tedious to do 8 times, and 2) the artist will probably want to make decisions on how the image is cropped.*
 
 ####Name the body of work including the dimensions at the end.  
-For example: 1name88x31.jpg, 1name120x240.jpg, 1name120x600.jpg, etc.  The second body of work would be 2name88x31.jpg, 2name120x240.jpg, 2name120x600.jpg, etc. 
+For example: 
+ * 1name88x31.jpg
+ * 1name120x240.jpg
+ * 1name120x600.jpg
+ * ...  
+
+The second body of work would be 
+ * 2name88x31.jpg
+ * 2name120x240.jpg
+ * 2name120x600.jpg
+ * ...
+
+#### File Formats
+file formats for the images can be any image format (jpg, gif, png) but must have the extension ".jpg". So if you create a gif, you need to name it with a .jpg extension anyway.
 
 ####Pack all the images up and send them to us with a curatorial statement for the show
 
