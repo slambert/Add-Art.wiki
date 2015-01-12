@@ -1,4 +1,4 @@
-##How it works 
+## How it works 
 Add-Art works with [AdBlockPlus](http://adblockplus.org)
 
 * In artbanners.js our code makes a request for the AdBlockPlus object, then we parasite on it by substituting our  function "shouldLoad" for ABP's old "shouldLoad" function.  
@@ -8,7 +8,8 @@ Add-Art works with [AdBlockPlus](http://adblockplus.org)
  * We pick an image from the best-dimension-matching images using the number we picked earlier.
 * Code returns and firefox functions as normal.
 
+## About the shows
 
-###Helpful Links###
-* "Building an Extension":http://developer.mozilla.org/en/docs/Building_an_Extension*Test
-* "Setting up extension development environment":http://developer.mozilla.org/en/docs/Setting_up_extension_development_environment
+A show is made up of 8 sets of images. Each of those need to be cropped into 19 standard banner sizes.
+
+When people click on the images, it can go to more information about the show (this doesn't work consistently).
