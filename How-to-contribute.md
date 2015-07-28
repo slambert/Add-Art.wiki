@@ -8,7 +8,5 @@ Here’s what you can do.
 
 4. Read up on this wiki to learn more, or ask on the list...
 
-Curating happens through a recommendation system. If/when we’re able to take open submissions, we will let people know through the announcement mailing list. You can sign up on our [contact page](http://add-art.org/contact)
-
 
 
